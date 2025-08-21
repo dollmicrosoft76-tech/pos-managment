@@ -1,0 +1,25 @@
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import '~bootstrap/scss/bootstrap';
+
+// Layout
+@import 'layout';
+@import 'navbar';
+@import 'sidebar';
+
+// Pages
+@import 'dashboard';
+@import 'pos';
+@import 'products';
+@import 'reports';
+
+// Components
+@import 'cards';
+@import 'tables';
+@import 'forms';
+@import 'buttons';
+
+// Utilities
+@import 'utilities';
